@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 287" width="740" height="287">
+<rect width="100%" height="100%" rx="8" fill="#f0f4ee"/>
+<text x="12" y="32" font-family="DejaVu Sans" font-size="13" fill="#20372b">Original Alpha 1</text>
+<rect x="225" y="16" width="393.73333333333335" height="22" rx="3" fill="#829b83"/>
+<text x="625.7333333333333" y="32" font-family="DejaVu Sans" font-size="12" fill="#20372b">2.953 GB</text>
+<text x="12" y="68" font-family="DejaVu Sans" font-size="13" fill="#20372b">X.2</text>
+<rect x="225" y="52" width="361.73333333333335" height="22" rx="3" fill="#829b83"/>
+<text x="593.7333333333333" y="68" font-family="DejaVu Sans" font-size="12" fill="#20372b">2.713 GB</text>
+<text x="12" y="104" font-family="DejaVu Sans" font-size="13" fill="#20372b">Z.11</text>
+<rect x="225" y="88" width="327.8666666666667" height="22" rx="3" fill="#829b83"/>
+<text x="559.8666666666667" y="104" font-family="DejaVu Sans" font-size="12" fill="#20372b">2.459 GB</text>
+<text x="12" y="140" font-family="DejaVu Sans" font-size="13" fill="#20372b">Z.17 / Z.20</text>
+<rect x="225" y="124" width="333.46666666666664" height="22" rx="3" fill="#829b83"/>
+<text x="565.4666666666667" y="140" font-family="DejaVu Sans" font-size="12" fill="#20372b">2.501 GB</text>
+<text x="12" y="176" font-family="DejaVu Sans" font-size="13" fill="#20372b">Z.23</text>
+<rect x="225" y="160" width="334.2666666666667" height="22" rx="3" fill="#829b83"/>
+<text x="566.2666666666667" y="176" font-family="DejaVu Sans" font-size="12" fill="#20372b">2.507 GB</text>
+<text x="12" y="212" font-family="DejaVu Sans" font-size="13" fill="#20372b">Alpha Refresh 1</text>
+<rect x="225" y="196" width="334.2666666666667" height="22" rx="3" fill="#829b83"/>
+<text x="566.2666666666667" y="212" font-family="DejaVu Sans" font-size="12" fill="#20372b">2.507 GB</text>
+<text x="12" y="248" font-family="DejaVu Sans" font-size="13" fill="#20372b">Beta 1</text>
+<rect x="225" y="232" width="334.2666666666667" height="22" rx="3" fill="#38643a"/>
+<text x="566.2666666666667" y="248" font-family="DejaVu Sans" font-size="12" fill="#20372b">2.507 GB</text>
+</svg>

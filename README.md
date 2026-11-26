@@ -1,7 +1,11 @@
 # IULinux website
 
-The official IULinux 0.1 Alpha 1 website and technical Handbook. This is a lightweight static site intended for Cloudflare Pages.
+Static website for IULinux 0.2 Beta 1, with historical Alpha release information and the Alpha Technical Handbook.
 
-The site records the current release artifact and its known limitations with the public ISO and checksum endpoints recorded in the release section. Authentic IULinux branding and desktop preview assets are stored in `assets/`; the technical content in `handbook.html` was written from the local read-only IULinux reference repository.
+Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`. The site has no build step.
 
-The public ISO and matching SHA-256 endpoints are recorded in the website release section. Before each publication, confirm the release identity/volume label and run a link/accessibility check in the target hosting environment.
+The official Beta 1 ISO and checksum links are in `index.html`, alongside the release metadata and verification instructions.
+
+The AB.7 and Beta screenshots are original captures. Review the hostname and desktop folder label visible in the Beta capture before publication.
+
+The editorial-final Beta handbook is supplied as `handbook.html` and `assets/downloads/IULinux-0.2-Beta1-Handbook.pdf`. The editable source and generator are kept outside the website checkout. The legacy website generator is disabled. The Alpha editions remain historical references.

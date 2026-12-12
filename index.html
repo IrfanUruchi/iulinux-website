@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Download IULinux 0.2 Beta 1 for AMD64, released November 26, 2026. Includes ISO integrity and installation instructions.">
+  <meta name="description" content="IULinux 0.2 Beta 2 for AMD64 was released December 12, 2026 through the signed APT archive. New installations use the Beta 1 ISO.">
   <link rel="icon" href="assets/iulinux-mark.png" type="image/png">
-  <title>IULinux 0.2 Beta 1</title>
+  <title>IULinux 0.2 Beta 2</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="overrides.css?v=20261024-3">
   <link rel="stylesheet" href="branding.css">
@@ -15,11 +15,10 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "IULinux",
-  "softwareVersion": "0.2 Beta 1",
-  "datePublished": "2026-11-26",
+  "softwareVersion": "0.2 Beta 2",
+  "datePublished": "2026-12-12",
   "processorRequirements": "AMD64 (x86-64)",
-  "downloadUrl": "https://releases.irfanuruchi.in/IULinux-0.2-beta1-amd64.iso",
-  "fileSize": "2,506,704,896 bytes"
+  "downloadUrl": "https://github.com/IrfanUruchi/iulinux-archive"
 }
   </script>
 </head>
@@ -37,10 +36,10 @@
   <main id="main">
     <section id="top" class="hero section-wrap">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> IULinux 0.2 Beta 1</p>
-        <h1>A Linux workstation built on KDE Plasma.</h1>
-        <p class="lede">IULinux 0.2 Beta 1 combines Ubuntu 26.04 LTS, KDE Plasma, IULinux Settings, a PackageKit-backed App Store, signed IULinux updates and opt-in workstation profiles.</p>
-        <div class="hero-actions"><a class="button button-primary" href="https://releases.irfanuruchi.in/IULinux-0.2-beta1-amd64.iso">Download Beta 1 ISO</a><a class="button button-secondary" href="handbook.html">Open Handbook <span aria-hidden="true">↗</span></a></div>
+        <p class="eyebrow"><span class="status-dot"></span> Released <time datetime="2026-12-12">December 12, 2026</time></p>
+        <h1>IULinux 0.2 Beta 2</h1>
+        <p class="lede">IULinux is an independently developed Linux distribution based on Ubuntu 26.04 LTS and KDE Plasma. Beta 2 improves system updates, package transaction safeguards and hardware management.</p>
+        <div class="hero-actions"><a class="button button-primary" href="https://releases.irfanuruchi.in/IULinux-0.2-beta1-amd64.iso">Download Beta 1 ISO</a><a class="button button-secondary" href="assets/downloads/IULinux-0.2-Beta2-Handbook.pdf">Beta 2 Handbook (PDF) <span aria-hidden="true">↗</span></a></div>
       </div>
 
       <figure class="hero-showcase">
@@ -49,19 +48,19 @@
       </figure>
     </section>
 
-    <section class="signal-strip"><div><strong>Ubuntu 26.04 LTS base</strong><span>amd64 / Resolute</span></div><div><strong>KDE Plasma</strong><span>IULinux desktop integration</span></div><div><strong>Signed updates</strong><span>Official APT archive</span></div></section>
+    <section class="signal-strip"><div><strong>Ubuntu 26.04 LTS base</strong><span>amd64 / Resolute</span></div><div><strong>KDE Plasma</strong><span>IULinux desktop integration</span></div><div><strong>Signed APT archive</strong><span>RSA-4096</span></div></section>
 
     <section id="features" class="section-wrap content-section">
-      <div class="section-intro"><p class="eyebrow">The system</p><h2>IULinux Desktop</h2><p>These are components of the Beta 1 desktop. Some features depend on the hardware and available system services.</p></div>
+      <div class="section-intro"><h2>IULinux Desktop</h2></div>
       <div class="feature-grid">
-        <article class="feature-card"><span class="card-index">01</span><h3>System visibility</h3><p>Settings reports displays, audio, input, storage, connectivity, security, battery and provider state from the running system.</p><span class="badge badge-built">Implemented</span></article>
-        <article class="feature-card"><span class="card-index">02</span><h3>Guarded software</h3><p>The App Store searches local AppStream metadata and previews PackageKit actions before authorization-gated installation or removal.</p><span class="badge badge-built">Implemented</span></article>
-        <article class="feature-card"><span class="card-index">03</span><h3>Authenticated updates</h3><p>The IULinux repository package pairs a dedicated keyring with a Signed-By source so APT can verify IULinux packages.</p><span class="badge badge-tested">Release component</span></article>
-        <article class="feature-card"><span class="card-index">04</span><h3>Workstation profiles</h3><p>23 manifest-backed add-ons cover development, media, design, engineering, gaming and authorized security research.</p><span class="badge badge-experimental">Optional</span></article>
+        <article class="feature-card"><h3>System &amp; Kernel</h3><p>In IULinux Settings, Apps &amp; Updates shows the running and installed kernels, reboot status, and loaded and on-disk NVIDIA module versions. Boot integrity and recovery status actions open an administrator-authorized inspection.</p></article>
+        <article class="feature-card"><h3>App Store</h3><p>The App Store requires a trusted-package simulation and checks that the reviewed plan still matches before applying it. It rejects protected package removals and removals that would also remove dependencies.</p></article>
+        <article class="feature-card"><h3>Processor power</h3><p>Saved presets persist across restarts and are checked against limits derived from detected hardware. Startup restoration is opt-in and reapplies previously verified limits when hardware identity and policy still match.</p></article>
+        <article class="feature-card"><h3>Power and display policies</h3><p>Supported hardware providers can switch power policy automatically when AC power is connected or disconnected. Display controls offer supported per-output refresh rates, saved presets, timed rollback and separate AC and battery policies.</p></article>
       </div>
     </section>
 
-    <section id="profiles" class="dark-section"><div class="section-wrap split-section"><div><p class="eyebrow eyebrow-green">Optional profiles</p><h2>Install the workstation tools you need.</h2><p>Optional package profiles cover development, engineering, media, design, gaming, and authorized security research. They are not installed by default.</p></div><div class="profile-list"><div><span>COMPUTE</span><strong>AI, Cloud / DevOps and Hermes setup tools</strong></div><div><span>BUILD</span><strong>Mobile, Embedded and FPGA / Digital Design</strong></div><div><span>MEDIA</span><strong>Audio, video, photography and transcoding</strong></div><div><span>DESIGN</span><strong>Painting, image, vector, publishing, CAD and 3D</strong></div><div><span>ARCH</span><strong>Parametric design and interior planning</strong></div><div><span>GAME</span><strong>Gaming and classic emulation add-ons</strong></div><div><span>SEC</span><strong>Authorized penetration and Android research</strong></div></div></div></section>
+    <section id="profiles" class="dark-section"><div class="section-wrap split-section"><div><p class="eyebrow eyebrow-green">Optional profiles</p><h2>Workstation profiles</h2><p>Install profiles individually to add packages for a specific workload.</p></div><div class="profile-list"><div><span>COMPUTE</span><strong>AI, Cloud / DevOps and Hermes setup tools</strong></div><div><span>BUILD</span><strong>Mobile, Embedded and FPGA / Digital Design</strong></div><div><span>MEDIA</span><strong>Audio, video, photography and transcoding</strong></div><div><span>DESIGN</span><strong>Painting, image, vector, publishing, CAD and 3D</strong></div><div><span>ARCH</span><strong>Parametric design and interior planning</strong></div><div><span>GAME</span><strong>Gaming and classic emulation add-ons</strong></div><div><span>SEC</span><strong>Authorized penetration and Android research</strong></div></div></div></section>
 
     <section id="screenshots" class="section-wrap content-section">
       <div class="section-intro">
@@ -80,21 +79,23 @@
     <section id="download" class="download-section">
       <div class="section-wrap download-inner">
         <div>
-          <h2>IULinux 0.2 Beta 1</h2>
-          <p>Released <time datetime="2026-11-26">November 26, 2026</time> for AMD64 (x86-64). The installation image is approximately 15.10% smaller than the original Alpha 1 image.</p>
+          <h2>Download and upgrade</h2>
+          <p>Beta 2 is delivered through the signed APT archive for AMD64 (x86-64). Existing users can upgrade in place without reinstalling. Check for updates through the IULinux update interface and review the proposed changes before applying them. The Beta 2 handbook covers the APT upgrade procedure in section 2.6.</p>
+          <p>For a fresh installation, use the existing Beta 1 ISO, then update through APT. No new installation ISO was produced for Beta 2.</p>
           <dl class="release-metadata">
             <dt>ISO filename</dt><dd><code>IULinux-0.2-beta1-amd64.iso</code></dd>
             <dt>Image size</dt><dd>2,506,704,896 bytes · 2.51 GB (2.33 GiB)</dd>
             <dt>SHA-256</dt><dd class="checksum"><code id="beta-checksum">67ac381f71f8a70b980493980c80661f5a2a740278e2eb9bcfb8b9838f08408f</code><button id="copy-checksum" class="button button-secondary" type="button" hidden>Copy SHA-256</button><span id="copy-status" role="status"></span></dd>
           </dl>
-          <p>The complete public download was independently checked against the exact byte count, the published SHA-256, and the original release digest.</p>
           <div class="release-actions">
             <a class="button button-primary" href="https://releases.irfanuruchi.in/IULinux-0.2-beta1-amd64.iso">Download Beta 1 ISO</a>
             <a class="button button-secondary" href="https://releases.irfanuruchi.in/IULinux-0.2-beta1-amd64.iso.sha256">Download SHA-256</a>
           </div>
         </div>
         <div class="release-card">
-          <strong>Beta 1 · AMD64</strong>
+          <strong>Beta 2 · AMD64</strong>
+          <a class="text-link text-link-light" href="https://github.com/IrfanUruchi/iulinux-archive">Official package repository</a>
+          <a class="text-link text-link-light" href="assets/downloads/IULinux-0.2-Beta2-Handbook.pdf#page=10">Beta 2 upgrade instructions (PDF)</a>
           <a class="text-link text-link-light" href="#verify-iso">Verification and installation</a>
           <a class="text-link text-link-light" href="release-archive.html">Alpha release archive</a>
         </div>
@@ -113,21 +114,21 @@
         <dd><code>Get-FileHash -Algorithm SHA256 -LiteralPath './IULinux-0.2-beta1-amd64.iso'</code></dd>
       </dl>
       <p>Compare the result with the digest in the download section and the published checksum file. Letter case does not affect the comparison. Confirm that the file is exactly 2,506,704,896 bytes. If either check fails, download a fresh copy before creating installation media.</p>
-      <p><a href="handbook.html#2-download-installation-and-first-boot">Read the handbook’s USB preparation, installation and first-boot instructions</a>.</p>
+      <p><a href="assets/downloads/IULinux-0.2-Beta2-Handbook.pdf#page=7">USB preparation, installation and first boot (PDF)</a>.</p>
     </section>
 
     <section id="engineering" class="section-wrap content-section">
       <h2>Engineering</h2>
       <div class="engineering-grid">
-        <article><h3>Desktop</h3><p>Native Plasma dock and integrated Settings, with asynchronous status probes and less frequent polling for disabled watchers.</p></article>
-        <article><h3>Hardware management</h3><p>AC and battery policies use hardware-aware provider selection. Native ASUS and generic paths depend on available hardware interfaces.</p></article>
-        <article><h3>Distribution and security</h3><p>Six Debian packages define the system. Signed APT metadata authenticates updates, with manual installation as the default.</p></article>
-        <article><h3>Recovery</h3><p>Supported Plasma layouts can opt into guided dock migration. Recovery records preserve a route back to the previous layout.</p></article>
-        <article><h3>Image size</h3><p>The Beta image is approximately 15.10% smaller than the original Alpha 1 image. Workstation runtimes are available through optional profiles.</p></article>
-        <article><h3>Qualification</h3><p>365/365 Python regression tests passed. The developer confirmed ten VM checks, including Secure Boot installation. The physical ASUS capture records desktop operation.</p></article>
+        <article><h3>Update Guardian</h3><p>IULinux Update Guardian checks the APT plan before dpkg runs and blocks removals or downgrades of protected packages, including IULinux components and critical boot and kernel packages.</p></article>
+        <article><h3>Kernel and NVIDIA updates</h3><p>A separately reviewed maintenance path checks that replacement NVIDIA modules match the target kernel and that the required firmware is present before allowing changes to protected modules.</p></article>
+        <article><h3>Archive authentication</h3><p>APT verifies RSA-4096-signed repository metadata using the dedicated keyring selected by <code>Signed-By</code>. The revised keyring package retains the current and legacy keys. An intact Beta 1 trust configuration can authenticate the Beta 2 archive.</p></article>
+        <article><h3>Security updates and firmware</h3><p>Optional unattended updates can schedule Ubuntu security updates on AC power. Firmware discovery uses fwupd and LVFS. Release checks covered a security dry run and firmware discovery.</p></article>
+        <article><h3>Release records</h3><p>All six release packages are publicly available. Public archive commit <a href="https://github.com/IrfanUruchi/iulinux-archive/commit/a5ba91c"><code>a5ba91c</code></a>. Release source commit <code>f1bbd1d</code>.</p></article>
+        <article><h3>Release qualification</h3><p>521/521 regression tests passed (503 Python and 18 JavaScript). Physical acceptance covered a signed upgrade from an intermediate installation on one ASUS ROG Strix G16. The public signed package index was verified separately.</p></article>
       </div>
-      <p><a href="handbook.html#16-experimental-qualification-and-observations">Qualification history and open checks</a></p>
-      <aside class="research"><h3>IUVMM</h3><p>IUVMM is the next engineering research direction, with its own implementation and qualification milestones.</p></aside>
+      <p><a href="assets/downloads/IULinux-0.2-Beta2-Handbook.pdf#page=52">Release qualification and remaining checks (PDF)</a></p>
+      <aside class="research"><h3>Future development</h3><p>Planned work includes ARM64, expanded OEM hardware management, RGB lighting, cooling and fan management, advanced CPU and GPU controls, and a redesigned Settings experience.</p></aside>
     </section>
 
     <section id="publications" class="section-wrap content-section">
@@ -162,9 +163,9 @@
         </div>
       </article>
       <article class="publication-row">
-        <h3>IULinux 0.2 Beta 1 — Technical and User Handbook</h3>
-        <p>Installation, desktop use, troubleshooting and maintenance. Revised November 26, 2026.</p>
-        <p><a href="handbook.html">Read handbook</a> · <a href="assets/downloads/IULinux-0.2-Beta1-Handbook.pdf">Download handbook PDF</a></p>
+        <h3>IULinux 0.2 Beta 2 — Technical and User Handbook</h3>
+        <p>Installation, in-place upgrades, system maintenance and release qualification. December 12, 2026.</p>
+        <p><a href="assets/downloads/IULinux-0.2-Beta2-Handbook.pdf">Beta 2 handbook (PDF)</a> · Beta 1 archive: <a href="handbook.html">HTML</a> · <a href="assets/downloads/IULinux-0.2-Beta1-Handbook.pdf">PDF</a></p>
       </article>
       <article class="publication-row">
         <h3>IULinux textbook</h3>
@@ -174,12 +175,12 @@
 
     <section class="section-wrap content-section">
       <h2>Project resources</h2>
-      <p><a href="https://irfanuruchi.github.io/iulinux-archive/">Signed APT archive</a> · <a href="https://github.com/IrfanUruchi/IULinux">Operating-system source</a></p>
+      <p><a href="https://irfanuruchi.github.io/iulinux-archive/">Signed APT archive</a> · <a href="https://github.com/IrfanUruchi/iulinux-archive">Package repository on GitHub</a> · <a href="https://github.com/IrfanUruchi/IULinux">Operating-system source</a></p>
     </section>
-    <section id="faq" class="section-wrap content-section"><div class="section-intro"><p class="eyebrow">FAQ</p><h2>IULinux release questions</h2></div><div class="link-stack"><details><summary>Can I download the ISO now?</summary><p>Yes. The <a href="#download">Download section</a> contains the public Beta 1 ISO and checksum.</p></details><details><summary>What hardware is supported?</summary><p>The target is amd64. There is no universal compatibility matrix; graphics, firmware, Secure Boot, NVIDIA and power behavior must be tested on the target machine.</p></details><details><summary>Where was Secure Boot tested?</summary><p>Beta 1 installation and boot were accepted in the tested VM. See the <a href="handbook.html#15-installation-image-engineering-and-boot-integrity">boot integrity chapter</a> for the qualification scope.</p></details><details><summary>Where are updates published?</summary><p>The independent signed archive is linked in the <a href="handbook.html#8-app-store-and-guarded-package-transactions">package management</a> chapter.</p></details></div></section>
+    <section id="faq" class="section-wrap content-section"><div class="section-intro"><p class="eyebrow">FAQ</p><h2>IULinux release questions</h2></div><div class="link-stack"><details><summary>Do I need to reinstall for Beta 2?</summary><p>Existing installations can <a href="#download">upgrade through APT</a>. Use the Beta 1 ISO for a fresh installation.</p></details><details><summary>What hardware is supported?</summary><p>Beta 2 targets AMD64 (x86-64). Graphics, firmware, Secure Boot and power controls depend on the hardware and available system providers.</p></details><details><summary>Where was Secure Boot tested?</summary><p>Beta 1 installation and boot with Secure Boot enabled were verified in a virtual machine. Physical Secure Boot qualification remains open. See the <a href="assets/downloads/IULinux-0.2-Beta2-Handbook.pdf#page=52">qualification record (PDF)</a>.</p></details><details><summary>Where are updates published?</summary><p>The <a href="https://github.com/IrfanUruchi/iulinux-archive">official package repository</a> contains the release packages and signed APT metadata.</p></details></div></section>
   </main>
 
-  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#top"><img class="brand-image" src="assets/iulinux-mark.png" alt=""><span>IULinux</span></a><p>Open development for a focused Linux workstation.</p><a href="#publications">Publications</a><a href="https://github.com/IrfanUruchi/IULinux" target="_blank" rel="noreferrer">GitHub ↗</a></div></footer>
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#top"><img class="brand-image" src="assets/iulinux-mark.png" alt=""><span>IULinux</span></a><p>An independent Linux distribution based on Ubuntu and KDE Plasma.</p><a href="#publications">Publications</a><a href="https://github.com/IrfanUruchi/IULinux" target="_blank" rel="noreferrer">GitHub ↗</a></div></footer>
   <script src="script.js?v=20261126-2"></script>
 </body>
 </html>
